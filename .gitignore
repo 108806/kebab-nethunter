@@ -1,0 +1,15 @@
+# Heavy local artifacts — do not commit
+/downloads/*
+!/downloads/debloat_candidates.txt
+!/downloads/debloat_run.txt
+!/downloads/fastboot_getvar_all.txt
+!/downloads/pkg_*.txt
+
+/manual/
+/hcx/
+
+# Python/editor junk
+__pycache__/
+*.pyc
+*.tmp
+*.bak
